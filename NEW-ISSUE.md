@@ -19,7 +19,20 @@ The name can be a number (`3`) or a year (`2027`). Issues are listed newest firs
 
 ### 2. Choose the sections and their topic keys
 
-Each section needs a **key**: the topic students will put on their repositories. Keys are lowercase words joined by hyphens, such as `the-need-for-speed`. Write the keys down now. Students need them in Part 2, and they must be typed exactly the same in both places.
+Each section needs a **key**: the topic students will put on their repositories. Keys are lowercase words joined by hyphens, such as `big-data`. Write the keys down now. Students need them in Part 2, and they must be typed exactly the same in both places.
+
+Keep keys short so students are more likely to type them correctly. To show a longer heading with punctuation and capitals, give the section a `title` in `issue.json`. Students only type the key; the site shows the title:
+
+```json
+{ "key": "speed", "title": "The Need for Speed: A Guide to Not Waiting", "color": "#5A1F66" }
+```
+
+| Key (students type this) | Without a `title`, the heading is | With a `title`, the heading is |
+| --- | --- | --- |
+| `speed` | Speed | The Need for Speed: A Guide to Not Waiting |
+| `big-data` | Big Data | Big Data, Smaller Residuals |
+
+A section without a `title` gets its heading from the key. Hyphens become spaces, and each word starts with a capital letter. This happens in `humanizeSlug` and `sectionLabel` in [assets/index.js](assets/index.js), and [scripts/build-issues.mjs](scripts/build-issues.mjs) checks each `title` and copies it into `data/issues.json`.
 
 ### 3. Create the issue folder
 
@@ -31,7 +44,7 @@ Each section needs a **key**: the topic students will put on their repositories.
 | File | What to do |
 | --- | --- |
 | `issue.json` | Write the description and list the sections in display order, each with its key, a color, and an optional title. |
-| `editorial.md` | Write the editorial in Markdown. Math in `$…$` works. |
+| `editorial.md` | Write the editorial in Markdown. LaTeX math works; see [Writing math](#writing-math). |
 | `cover.jpg` | Upload the cover image (**Add file → Upload files**). `.png`, `.webp`, `.avif` and `.gif` also work. |
 | `closing.jpg` | Upload the image shown after the issue's articles. |
 
@@ -41,8 +54,8 @@ Example `issue.json`:
 {
   "description": "A short paragraph about the theme of this issue.",
   "sections": [
-    { "key": "the-need-for-speed", "title": "The Need for Speed: A Guide to Not Waiting", "color": "#5A1F66" },
-    { "key": "big-data-smaller-residuals", "title": "Big Data, Smaller Residuals", "color": "#073891" }
+    { "key": "speed", "title": "The Need for Speed: A Guide to Not Waiting", "color": "#5A1F66" },
+    { "key": "big-data", "title": "Big Data, Smaller Residuals", "color": "#073891" }
   ]
 }
 ```
@@ -70,7 +83,7 @@ To check locally before pushing, run `npm run build:issues`.
 Give each student two topics:
 
 - the issue topic, such as `issue-3`
-- their section's key, such as `big-data-smaller-residuals`
+- their section's key, such as `big-data`
 
 ## Part 2: Students connect their repositories
 
@@ -87,7 +100,7 @@ The repository must be in the organization and **public**. Private repositories 
 | Title | The first `# Heading` in `README.md` | The article's title. Without one, the repository name is used. |
 | Abstract | The first paragraph after the title in `README.md` | The summary on the article's card. Put it before any images or tables. |
 | Paper | A `.pdf` file in a top-level `pdf/` folder, ideally named `title.pdf` | The **Read the PDF** button. If there are several PDFs, `title.pdf` is used, otherwise the first one. |
-| Author bio | A `.md` file in a top-level `bio/` folder, starting with `# Your Name` | The author bio popup. |
+| Author bio | A `.md` file in a top-level `bio/` folder, starting with `# Your Name` | The author bio popup. LaTeX math works; see [Writing math](#writing-math). |
 | Author photo | An image (`.jpg`, `.png`, `.webp`) in the same `bio/` folder | The photo in the bio popup. |
 
 The repository should look like this:
@@ -105,7 +118,7 @@ bio/
 
 1. Open the repository on GitHub.
 2. Select the gear icon next to **About** on the right side of the page.
-3. In **Topics**, type the issue topic (`issue-3`) and press Enter. Then type your section key (`big-data-smaller-residuals`) and press Enter.
+3. In **Topics**, type the issue topic (`issue-3`) and press Enter. Then type your section key (`big-data`) and press Enter.
 4. Select **Save changes**.
 
 Use exactly one `issue-` topic and one section topic, spelled exactly as the editors sent them. Students have the Maintain role on their repositories, which allows editing topics. If you can't see the gear icon, ask an editor to check your access.
@@ -138,6 +151,31 @@ Open <https://middlebury-applied-math-journal.github.io/> and check that:
 - the cover, closing image and editorial appear
 
 An article listed under **Other repositories** at the bottom of the page has no `issue-` topic. One listed under **Other** within the issue has the issue topic but no section topic.
+
+## Writing math
+
+The site renders LaTeX math with MathJax in article abstracts, author bios and the editorial. Use these delimiters:
+
+| Write | Result |
+| --- | --- |
+| `$…$` or `\(…\)` | Inline math, such as `$e^{i\pi} + 1 = 0$` |
+| `$$…$$` or `\[…\]` | Display math, centered on its own line |
+
+Math commands such as `\frac`, `\int`, `\sum`, Greek letters, `aligned` and matrices work. Document commands such as `\section`, `\cite` or `\usepackage` don't.
+
+**In bios and the editorial,** the Markdown is converted to HTML before MathJax runs, and Markdown removes the backslash from a backslash followed by a punctuation mark. Double the backslash in those cases:
+
+| To get | Write |
+| --- | --- |
+| `\\` (a line break in `aligned` or a matrix) | `\\\\` |
+| `\{` and `\}` | `\\{` and `\\}` |
+| `\,` `\;` `\!` (spacing) | `\\,` `\\;` `\\!` |
+
+Also avoid `*` inside math there, because Markdown can turn `$a*b*c$` into italics. Use `\ast` or `\cdot` instead.
+
+Commands made of letters, such as `\alpha` or `\frac`, need no change. Article abstracts in the README don't go through Markdown, so write them as normal LaTeX.
+
+The MathJax settings are in [index.html](index.html), and the Markdown conversion for bios and the editorial is `setBioMarkdown` in [assets/index.js](assets/index.js).
 
 ## Quick reference
 
