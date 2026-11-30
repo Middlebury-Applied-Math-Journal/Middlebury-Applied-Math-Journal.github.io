@@ -1,7 +1,7 @@
 {
   "description": "A short paragraph about the theme of this issue.",
   "sections": [
-    { "key": "first-section-topic", "color": "#2E7D32" },
-    { "key": "second-section-topic", "color": "#1565C0" }
+    { "key": "first-section-topic", "title": "A Fancier, Longer Title with punctuation",  "color": "#2E7D32" },
+    { "key": "second-section-topic", "title": "Another Section Title", "color": "#1565C0" }
   ]
 }
