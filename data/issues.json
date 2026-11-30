@@ -44,6 +44,8 @@
           "color": "#1A6321"
         }
       ],
+      "cover": "issues/2/cover.jpg",
+      "closing": "issues/2/closing.jpg",
       "editorial": "placeholder for editorial"
     }
   }
