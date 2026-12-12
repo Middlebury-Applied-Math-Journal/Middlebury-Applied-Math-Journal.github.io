@@ -7,7 +7,7 @@ A senior student research journal on mathematical methods and their applications
 
 An automatically generated index of every repository in the [Middlebury-Applied-Math-Journal](https://github.com/Middlebury-Applied-Math-Journal) organization. Rebuilt nightly by [GitHub Actions](.github/workflows/build-index.yml). See [SETUP.md](SETUP.md) for how it works, and [Organizing issues and sections](#organizing-issues-and-sections) to place an article in an issue.
 
-_Last built: 2026-12-11T00:15:54.081Z_
+_Last built: 2026-12-12T00:34:07.060Z_
 
 ## [Investigating the Biomarker Cascade of Alzheimer’s Disease](https://github.com/Middlebury-Applied-Math-Journal/alzheimers-biomarker-cascade)
 
