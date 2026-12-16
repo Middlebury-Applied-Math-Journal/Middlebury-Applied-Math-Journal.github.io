@@ -7,7 +7,7 @@ A senior student research journal on mathematical methods and their applications
 
 An automatically generated index of every repository in the [Middlebury-Applied-Math-Journal](https://github.com/Middlebury-Applied-Math-Journal) organization. Rebuilt nightly by [GitHub Actions](.github/workflows/build-index.yml). See [SETUP.md](SETUP.md) for how it works, and [Organizing issues and sections](#organizing-issues-and-sections) to place an article in an issue.
 
-_Last built: 2026-12-16T18:00:09.892Z_
+_Last built: 2026-12-16T18:27:27.924Z_
 
 ## [Investigating the Biomarker Cascade of Alzheimer’s Disease](https://github.com/Middlebury-Applied-Math-Journal/alzheimers-biomarker-cascade)
 
@@ -21,17 +21,47 @@ Vaccination rates can change with public perception of dis- ease risk, especiall
 
 **Contributors:** Andrew Dou
 
+## [Numerical Bifurcation Analysis of the One-Dimensional Bratu Problem Using Pseudo-Arclength Continuation](https://github.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation)
+
+Understanding the behavior of nonlinear differential equations requires identifying and analyzing their bifurcation points, where the number or stability of solutions may change. When analytical solutions are difficult to obtain, numerical methods provide an important tool for bifurcation analysis. However, numerically…
+
+**Contributors:** [@AlexLaakmann](https://github.com/AlexLaakmann)
+
 ## [Analyzing Our Impact on the Carbon Cycle Through Ordinary Diferential Equations](https://github.com/Middlebury-Applied-Math-Journal/carbon-cycle-ode)
 
 Carbon dioxide acts as a greenhouse gas when stored in the atmosphere. The burning of fossil fuels and biomass upsets the natural balance of the carbon cycle by releasing long-ago stored carbon into the air, tipping the equilibrium towards the atmospheric storage. A model consisting of a system of ordinary di!erential…
 
 **Contributors:** Megan Balparda
 
+## [The Chebyshev Acceleration of the Jacobi Method for Solving Sparse Linear Systems](https://github.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration)
+
+Course: MATH 0728 Advanced Numerical Analysis
+
+**Contributors:** [@hdieye](https://github.com/hdieye)
+
+## [Extrapolation Method on Google's PageRank Algorithm](https://github.com/Middlebury-Applied-Math-Journal/google-pagerank-extrapolation)
+
+PageRank is an algorithm developed by Google to determine the importance of webpage and help organize the results that show up in response to a random user's input. Since real world web graphs contain an enormous amount of pages and links, computing this eigenvector directly using eigenvalue solvers would br computatio…
+
+**Contributors:** [@cbisono-robot14](https://github.com/cbisono-robot14)
+
+## [The Randomized Kaczmarz Method for Solving Overdetermined Linear Systems](https://github.com/Middlebury-Applied-Math-Journal/kaczmarz-overdetermined-systems)
+
+Image reconstruction in Computed Tomography (CT) and digital signal processing relies heavily on solving large-scale overdetermined linear systems. For extremely large and sparse systems present in these applications, direct solvers are often computationally expensive and memory intensive. In contrast, iterative row-ac…
+
+**Contributors:** [@AidenHan8](https://github.com/AidenHan8)
+
 ## [Modeling Age-Specific Fishery Harvesting: Comparing a Leslie Matrix Model to a System of ODEs](https://github.com/Middlebury-Applied-Math-Journal/leslie-matrix-fishery-harvesting)
 
 Fishery management officials must balance maximizing economic gain with preserving fish populations. This challenge depends heavily on understanding how regulations on min- imum harvesting age a"ect long-term population dynamics. This paper compares a Leslie matrix and a system of ordinary diferential equations (ODEs)…
 
 **Contributors:** Izzy Pentony
+
+## [Initial-Guess Sensitivity of Gauss–Newton and Levenberg–Marquardt for Caffeine Pharmacokinetics](https://github.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity)
+
+Caffeine absorption and elimination rates appear in one-compartment pharmacokinetic models nonlinearly, so we must estimate them using a nonlinear least squares framework. We investigate how sensitive the Levenberg–Marquardt Method is to initial guesses for these rates, and we compare it with Gauss–Newton, to understan…
+
+**Contributors:** [@jgracepark](https://github.com/jgracepark)
 
 ## [Preventing the Next Pandemic: Epidemiological Compartmental Models, the Reproduction Number, and Determining Intervention Strategies](https://github.com/Middlebury-Applied-Math-Journal/pandemic-compartmental-models)
 
@@ -51,11 +81,23 @@ n 1996, Sinervo & Lively documented a striking natural phe- nomenon: the three m
 
 **Contributors:** Evan Flaks
 
+## [Accuracy and Efficiency in Rough Volatility: Numerical Methods for the Rough Bergomi Model](https://github.com/Middlebury-Applied-Math-Journal/rough-bergomi-hybrid-quadrature)
+
+Volatility describes the standard deviation of price of financial assets from their long term average. More volatility means more risk, but also more opportunities, so modeling them is a key factor in building any asset pricing model. Majority of classical stochastic volatility models enforce the assumption of idealize…
+
+**Contributors:** [@wozny-weronika-a](https://github.com/wozny-weronika-a)
+
 ## [The Math Behind Spatial Pattern Formation](https://github.com/Middlebury-Applied-Math-Journal/spatial-pattern-formation)
 
 Spatial patterns are present throughout many areas of nature such as in animal patterns and vegetation growth. Turing pat- terns are one way of mathematically modeling spatial pattern formation, and the reaction-di!usion principles which define the model have been shown to be the likely biological cause of pattern form…
 
 **Contributors:** Liza Platonov
+
+## [Evaluating Numerical Methods for Estimating Reserves using Thiele’s Differential Equation](https://github.com/Middlebury-Applied-Math-Journal/thiele-ode-life-insurance)
+
+Life insurance companies must set aside funds, known as reserves, to pay future claim obligations and remain profitable. Thiele's differential equation is a first-order linear ordinary differential equation that models how reserves change over time. This equation can be used by actuaries to determine reserve values at…
+
+**Contributors:** [@molnordquist](https://github.com/molnordquist)
 
 ## [Modeling Fluid Dynamics of Oxidized 3,3’,5,5’ Tetramethylbenzidine (TMBOX) in a Microfluidic Biosensor](https://github.com/Middlebury-Applied-Math-Journal/tmbox-microfluidic-biosensor)
 

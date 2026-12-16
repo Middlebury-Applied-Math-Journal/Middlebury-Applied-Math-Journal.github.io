@@ -2,7 +2,7 @@
   "org": "Middlebury-Applied-Math-Journal",
   "title": "Middlebury Applied Math Journal",
   "description": "A senior student research journal on mathematical methods and their applications.",
-  "builtAt": "2026-12-16T18:00:09.892Z",
+  "builtAt": "2026-12-16T18:27:27.924Z",
   "repos": [
     {
       "name": "alzheimers-biomarker-cascade",
@@ -49,6 +49,35 @@
       }
     },
     {
+      "name": "bratu-pseudo-arclength-continuation",
+      "displayTitle": "Numerical Bifurcation Analysis of the One-Dimensional Bratu Problem Using Pseudo-Arclength Continuation",
+      "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation",
+      "description": null,
+      "summary": "Understanding the behavior of nonlinear differential equations requires identifying and analyzing their bifurcation points, where the number or stability of solutions may change. When analytical solutions are difficult to obtain, numerical methods provide an important tool for bifurcation analysis. However, numerically…",
+      "contributors": [
+        {
+          "login": "AlexLaakmann",
+          "htmlUrl": "https://github.com/AlexLaakmann",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/190509552?v=4",
+          "name": null
+        }
+      ],
+      "contributorsOverflow": false,
+      "isFork": false,
+      "isArchived": false,
+      "updatedAt": "2026-12-15T05:57:04Z",
+      "topics": [
+        "an-ode-to-numerical-odes",
+        "issue-2"
+      ],
+      "pdfUrl": null,
+      "bio": {
+        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation/main/bio/bio.md",
+        "imageUrl": null,
+        "name": "Alex Laakmann"
+      }
+    },
+    {
       "name": "carbon-cycle-ode",
       "displayTitle": "Analyzing Our Impact on the Carbon Cycle Through Ordinary Diferential Equations",
       "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/carbon-cycle-ode",
@@ -71,6 +100,93 @@
       }
     },
     {
+      "name": "chebyshev-semi-iteration",
+      "displayTitle": "The Chebyshev Acceleration of the Jacobi Method for Solving Sparse Linear Systems",
+      "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration",
+      "description": null,
+      "summary": "Course: MATH 0728 Advanced Numerical Analysis",
+      "contributors": [
+        {
+          "login": "hdieye",
+          "htmlUrl": "https://github.com/hdieye",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/339356880?v=4",
+          "name": null
+        }
+      ],
+      "contributorsOverflow": false,
+      "isFork": false,
+      "isArchived": false,
+      "updatedAt": "2026-12-15T23:51:09Z",
+      "topics": [
+        "issue-2",
+        "the-need-for-speed"
+      ],
+      "pdfUrl": null,
+      "bio": {
+        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration/main/bio/bio.md",
+        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration/main/bio/headshot.png",
+        "name": null
+      }
+    },
+    {
+      "name": "google-pagerank-extrapolation",
+      "displayTitle": "Extrapolation Method on Google's PageRank Algorithm",
+      "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/google-pagerank-extrapolation",
+      "description": "TBD",
+      "summary": "PageRank is an algorithm developed by Google to determine the importance of webpage and help organize the results that show up in response to a random user's input. Since real world web graphs contain an enormous amount of pages and links, computing this eigenvector directly using eigenvalue solvers would br computatio…",
+      "contributors": [
+        {
+          "login": "cbisono-robot14",
+          "htmlUrl": "https://github.com/cbisono-robot14",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/339424175?v=4",
+          "name": null
+        }
+      ],
+      "contributorsOverflow": false,
+      "isFork": false,
+      "isArchived": false,
+      "updatedAt": "2026-12-16T18:24:20Z",
+      "topics": [
+        "issue-2",
+        "the-need-for-speed"
+      ],
+      "pdfUrl": null,
+      "bio": {
+        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/google-pagerank-extrapolation/main/bio/bio.md",
+        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/google-pagerank-extrapolation/main/bio/basic.png",
+        "name": null
+      }
+    },
+    {
+      "name": "kaczmarz-overdetermined-systems",
+      "displayTitle": "The Randomized Kaczmarz Method for Solving Overdetermined Linear Systems",
+      "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/kaczmarz-overdetermined-systems",
+      "description": null,
+      "summary": "Image reconstruction in Computed Tomography (CT) and digital signal processing relies heavily on solving large-scale overdetermined linear systems. For extremely large and sparse systems present in these applications, direct solvers are often computationally expensive and memory intensive. In contrast, iterative row-ac…",
+      "contributors": [
+        {
+          "login": "AidenHan8",
+          "htmlUrl": "https://github.com/AidenHan8",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/159857225?v=4",
+          "name": null
+        }
+      ],
+      "contributorsOverflow": false,
+      "isFork": false,
+      "isArchived": false,
+      "updatedAt": "2026-12-15T03:11:20Z",
+      "topics": [
+        "big-data-smaller-residuals",
+        "issue-2"
+      ],
+      "pdfUrl": null,
+      "bio": {
+        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/kaczmarz-overdetermined-systems/main/bio/bio.md",
+        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/kaczmarz-overdetermined-systems/main/bio/aiden_pic.jpg",
+        "name": null
+      }
+    },
+    {
       "name": "leslie-matrix-fishery-harvesting",
       "displayTitle": "Modeling Age-Specific Fishery Harvesting: Comparing a Leslie Matrix Model to a System of ODEs",
       "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/leslie-matrix-fishery-harvesting",
@@ -90,6 +206,35 @@
         "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/leslie-matrix-fishery-harvesting/main/bio/bio.md",
         "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/leslie-matrix-fishery-harvesting/main/bio/basic.png",
         "name": "Izzy Pentony"
+      }
+    },
+    {
+      "name": "levenberg-marquardt-caffeine-sensitivity",
+      "displayTitle": "Initial-Guess Sensitivity of Gauss–Newton and Levenberg–Marquardt for Caffeine Pharmacokinetics",
+      "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity",
+      "description": null,
+      "summary": "Caffeine absorption and elimination rates appear in one-compartment pharmacokinetic models nonlinearly, so we must estimate them using a nonlinear least squares framework. We investigate how sensitive the Levenberg–Marquardt Method is to initial guesses for these rates, and we compare it with Gauss–Newton, to understan…",
+      "contributors": [
+        {
+          "login": "jgracepark",
+          "htmlUrl": "https://github.com/jgracepark",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/159796297?v=4",
+          "name": null
+        }
+      ],
+      "contributorsOverflow": false,
+      "isFork": false,
+      "isArchived": false,
+      "updatedAt": "2026-12-15T19:26:25Z",
+      "topics": [
+        "big-data-smaller-residuals",
+        "issue-2"
+      ],
+      "pdfUrl": null,
+      "bio": {
+        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity/main/bio/Grace Park Bio.md",
+        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity/main/bio/Grace Park png.png",
+        "name": null
       }
     },
     {
@@ -159,6 +304,35 @@
       }
     },
     {
+      "name": "rough-bergomi-hybrid-quadrature",
+      "displayTitle": "Accuracy and Efficiency in Rough Volatility: Numerical Methods for the Rough Bergomi Model",
+      "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/rough-bergomi-hybrid-quadrature",
+      "description": "TBD",
+      "summary": "Volatility describes the standard deviation of price of financial assets from their long term average. More volatility means more risk, but also more opportunities, so modeling them is a key factor in building any asset pricing model. Majority of classical stochastic volatility models enforce the assumption of idealize…",
+      "contributors": [
+        {
+          "login": "wozny-weronika-a",
+          "htmlUrl": "https://github.com/wozny-weronika-a",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/292852953?v=4",
+          "name": null
+        }
+      ],
+      "contributorsOverflow": false,
+      "isFork": false,
+      "isArchived": false,
+      "updatedAt": "2026-12-15T14:23:28Z",
+      "topics": [
+        "issue-2",
+        "the-need-for-speed"
+      ],
+      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/rough-bergomi-hybrid-quadrature/main/pdf/Weronika_Final_Draft.pdf",
+      "bio": {
+        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/rough-bergomi-hybrid-quadrature/main/bio/bio.md",
+        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/rough-bergomi-hybrid-quadrature/main/bio/Weronika_picture.png",
+        "name": null
+      }
+    },
+    {
       "name": "spatial-pattern-formation",
       "displayTitle": "The Math Behind Spatial Pattern Formation",
       "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/spatial-pattern-formation",
@@ -178,6 +352,35 @@
         "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/spatial-pattern-formation/main/bio/bio.md",
         "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/spatial-pattern-formation/main/bio/basic.png",
         "name": "Liza Platonov"
+      }
+    },
+    {
+      "name": "thiele-ode-life-insurance",
+      "displayTitle": "Evaluating Numerical Methods for Estimating Reserves using Thiele’s Differential Equation",
+      "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/thiele-ode-life-insurance",
+      "description": null,
+      "summary": "Life insurance companies must set aside funds, known as reserves, to pay future claim obligations and remain profitable. Thiele's differential equation is a first-order linear ordinary differential equation that models how reserves change over time. This equation can be used by actuaries to determine reserve values at…",
+      "contributors": [
+        {
+          "login": "molnordquist",
+          "htmlUrl": "https://github.com/molnordquist",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/281955338?v=4",
+          "name": null
+        }
+      ],
+      "contributorsOverflow": false,
+      "isFork": false,
+      "isArchived": false,
+      "updatedAt": "2026-12-15T05:01:11Z",
+      "topics": [
+        "an-ode-to-numerical-odes",
+        "issue-2"
+      ],
+      "pdfUrl": null,
+      "bio": {
+        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/thiele-ode-life-insurance/main/bio/bio.md",
+        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/thiele-ode-life-insurance/main/bio/Molly_bio.png",
+        "name": "Molly Nordquist"
       }
     },
     {
