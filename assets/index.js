@@ -521,10 +521,13 @@
     return group;
   }
 
-  // One menu-bar link per issue, jumping to its heading.
+  // One menu-bar link per issue, jumping to its heading. Unlike the page
+  // (newest first), the menu runs oldest to newest: Issue 1, Issue 2, ...
+  // with "Other" still last.
   function renderIssueNav(issues) {
     if (!issueNav) return;
-    issueNav.replaceChildren(...issues.map((issue) =>
+    const ordered = [...issues].sort((a, b) => compareKeys(a.key, b.key, false));
+    issueNav.replaceChildren(...ordered.map((issue) =>
       el('li', {}, [
         el('a', { href: `#${slugId('issue-', issue.key)}`, className: 'site-nav-link' }, [issueLabel(issue.key)]),
       ])
