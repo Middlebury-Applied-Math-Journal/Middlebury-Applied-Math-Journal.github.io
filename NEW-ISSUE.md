@@ -99,7 +99,7 @@ The repository must be in the organization and **public**. Private repositories 
 | --- | --- | --- |
 | Title | The first `# Heading` in `README.md` | The article's title. Without one, the repository name is used. |
 | Abstract | The first paragraph after the title in `README.md` | The summary on the article's card. Put it before any images or tables. |
-| Paper | A `.pdf` file in a top-level `pdf/` folder, ideally named `title.pdf` | The **Read the PDF** button. If there are several PDFs, `title.pdf` is used, otherwise the first one. |
+| Paper | A `.pdf` file in a top-level `article/` folder, ideally named `title.pdf` | The **Read the PDF** button. If there are several PDFs, `title.pdf` is used, otherwise the first one. |
 | Author bio | A `.md` file in a top-level `bio/` folder, starting with `# Your Name` | The author bio popup. LaTeX math works; see [Writing math](#writing-math). |
 | Author photo | An image (`.jpg`, `.png`, `.webp`) in the same `bio/` folder | The photo in the bio popup. |
 
@@ -107,7 +107,7 @@ The repository should look like this:
 
 ```
 README.md        # Title, then the abstract as the first paragraph
-pdf/
+article/
   title.pdf
 bio/
   bio.md         # starts with "# Your Name"
@@ -185,7 +185,7 @@ The MathJax settings are in [index.html](index.html), and the Markdown conversio
 | Create `issues/3/` with `issue.json`, editorial and images | Editors | This repository |
 | Commit; **Build issues** runs | Editors | This repository |
 | Send `issue-3` and section keys to students | Editors | — |
-| Make repository public; add README title and abstract, `pdf/`, `bio/` | Students | Their repository |
+| Make repository public; add README title and abstract, `article/`, `bio/` | Students | Their repository |
 | Add topics `issue-3` and the section key | Students | Their repository |
 | Run **Build organization repository index**, then **Build issues** | Editors | This repository, Actions tab |
 | Check the live site | Editors | Website |

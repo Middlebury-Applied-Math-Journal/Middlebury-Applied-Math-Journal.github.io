@@ -149,31 +149,52 @@ async function getContributors(owner, repo) {
   }
 }
 
-// Returns the raw-content URL for a repo's PDF, or null if it has no
-// top-level `pdf/` directory or that directory holds no `.pdf` file.
+// Builds a raw.githubusercontent.com URL for a file in a repo, percent-encoding
+// each path segment so filenames with spaces, parentheses, `#` and the like
+// (e.g. `article/Final Journal article.pdf`) still resolve.
+function rawFileUrl(owner, repo, branch, ...segments) {
+  const encoded = [owner, repo, branch, ...segments].map(encodeURIComponent).join('/');
+  return `https://raw.githubusercontent.com/${encoded}`;
+}
+
+// Directories searched for a repo's paper, in order. `article/` is the
+// current convention; `pdf/` is the old name, kept so repos that haven't
+// renamed the folder yet still get a Read the PDF button.
+const PAPER_DIRS = ['article', 'pdf'];
+
+// Returns the raw-content URL for a repo's PDF, or null if none of
+// PAPER_DIRS exists at the top level or holds a `.pdf` file.
 // Prefers a file named exactly `title.pdf`, falling back to the first
 // PDF found. Raw GitHub content serves with `Access-Control-Allow-Origin:
 // *`, so the browser can `fetch()` it directly (it just can't be framed,
 // since raw.githubusercontent.com sends X-Frame-Options: deny).
 async function getPdfUrl(owner, repo, defaultBranch) {
-  const url = `${API_BASE}/repos/${owner}/${repo}/contents/pdf`;
+  for (const dir of PAPER_DIRS) {
+    const found = await findPdfInDir(owner, repo, defaultBranch, dir);
+    if (found) return found;
+  }
+  return null;
+}
+
+async function findPdfInDir(owner, repo, defaultBranch, dir) {
+  const url = `${API_BASE}/repos/${owner}/${repo}/contents/${dir}`;
   try {
     const res = await ghRequest(url);
     if (res.status === 404) return null;
     if (!res.ok) {
-      console.warn(`  pdf/ listing failed for ${owner}/${repo}: ${res.status}`);
+      console.warn(`  ${dir}/ listing failed for ${owner}/${repo}: ${res.status}`);
       return null;
     }
     const listing = await res.json();
-    if (!Array.isArray(listing)) return null; // pdf/ exists but isn't a directory
+    if (!Array.isArray(listing)) return null; // exists but isn't a directory
     const pdfFiles = listing.filter(
       (item) => item.type === 'file' && item.name.toLowerCase().endsWith('.pdf')
     );
     if (pdfFiles.length === 0) return null;
     const chosen = pdfFiles.find((item) => item.name.toLowerCase() === 'title.pdf') || pdfFiles[0];
-    return `https://raw.githubusercontent.com/${owner}/${repo}/${defaultBranch}/pdf/${chosen.name}`;
+    return rawFileUrl(owner, repo, defaultBranch, dir, chosen.name);
   } catch (err) {
-    console.warn(`  pdf/ listing errored for ${owner}/${repo}: ${err.message}`);
+    console.warn(`  ${dir}/ listing errored for ${owner}/${repo}: ${err.message}`);
     return null;
   }
 }
@@ -200,7 +221,7 @@ async function getBio(owner, repo, defaultBranch) {
     const image = files.find((item) => /\.(png|jpe?g|gif|webp|svg|avif)$/i.test(item.name));
     if (!markdown && !image) return null;
     const rawUrl = (item) =>
-      item ? `https://raw.githubusercontent.com/${owner}/${repo}/${defaultBranch}/bio/${item.name}` : null;
+      item ? rawFileUrl(owner, repo, defaultBranch, 'bio', item.name) : null;
     const name = markdown ? await getBioName(markdown.url) : null;
     return { markdownUrl: rawUrl(markdown), imageUrl: rawUrl(image), name };
   } catch (err) {

@@ -2,7 +2,7 @@
   "org": "Middlebury-Applied-Math-Journal",
   "title": "Middlebury Applied Math Journal",
   "description": "A senior student research journal on mathematical methods and their applications.",
-  "builtAt": "2026-12-16T18:27:27.924Z",
+  "builtAt": "2026-12-16T18:34:17.092Z",
   "repos": [
     {
       "name": "alzheimers-biomarker-cascade",
@@ -70,7 +70,7 @@
         "an-ode-to-numerical-odes",
         "issue-2"
       ],
-      "pdfUrl": null,
+      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation/main/article/Laakman_Senior_Project_Final.pdf",
       "bio": {
         "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation/main/bio/bio.md",
         "imageUrl": null,
@@ -121,7 +121,7 @@
         "issue-2",
         "the-need-for-speed"
       ],
-      "pdfUrl": null,
+      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration/main/article/Final%20Journal%20article.pdf",
       "bio": {
         "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration/main/bio/bio.md",
         "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration/main/bio/headshot.png",
@@ -150,7 +150,7 @@
         "issue-2",
         "the-need-for-speed"
       ],
-      "pdfUrl": null,
+      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/google-pagerank-extrapolation/main/article/Bisono%20-%20Applied%20Math%20Journal%20.pdf",
       "bio": {
         "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/google-pagerank-extrapolation/main/bio/bio.md",
         "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/google-pagerank-extrapolation/main/bio/basic.png",
@@ -179,7 +179,7 @@
         "big-data-smaller-residuals",
         "issue-2"
       ],
-      "pdfUrl": null,
+      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/kaczmarz-overdetermined-systems/main/article/Han_Senior_Project.pdf",
       "bio": {
         "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/kaczmarz-overdetermined-systems/main/bio/bio.md",
         "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/kaczmarz-overdetermined-systems/main/bio/aiden_pic.jpg",
@@ -230,10 +230,10 @@
         "big-data-smaller-residuals",
         "issue-2"
       ],
-      "pdfUrl": null,
+      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity/main/article/FINAL%20Park_Senior_Project.pdf",
       "bio": {
-        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity/main/bio/Grace Park Bio.md",
-        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity/main/bio/Grace Park png.png",
+        "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity/main/bio/Grace%20Park%20Bio.md",
+        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/levenberg-marquardt-caffeine-sensitivity/main/bio/Grace%20Park%20png.png",
         "name": null
       }
     },
@@ -376,7 +376,7 @@
         "an-ode-to-numerical-odes",
         "issue-2"
       ],
-      "pdfUrl": null,
+      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/thiele-ode-life-insurance/main/article/Applied_Math_Journal_Template__Copy_%20(9).pdf",
       "bio": {
         "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/thiele-ode-life-insurance/main/bio/bio.md",
         "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/thiele-ode-life-insurance/main/bio/Molly_bio.png",
