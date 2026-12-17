@@ -7,7 +7,7 @@ A senior student research journal on mathematical methods and their applications
 
 An automatically generated index of every repository in the [Middlebury-Applied-Math-Journal](https://github.com/Middlebury-Applied-Math-Journal) organization. Rebuilt nightly by [GitHub Actions](.github/workflows/build-index.yml). See [SETUP.md](SETUP.md) for how it works, and [Organizing issues and sections](#organizing-issues-and-sections) to place an article in an issue.
 
-_Last built: 2026-12-17T14:25:28.708Z_
+_Last built: 2026-12-17T15:10:32.786Z_
 
 ## [Investigating the Biomarker Cascade of Alzheimer’s Disease](https://github.com/Middlebury-Applied-Math-Journal/alzheimers-biomarker-cascade)
 
@@ -35,7 +35,7 @@ Carbon dioxide acts as a greenhouse gas when stored in the atmosphere. The burni
 
 ## [The Chebyshev Acceleration of the Jacobi Method for Solving Sparse Linear Systems](https://github.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration)
 
-Course: MATH 0728 Advanced Numerical Analysis
+Solving linear systems is a task shared among several fields such as math, science, and engineering. Using direct row reduction or Gaussian elimination to tackle these problems is common, but becomes computationally expensive when linear systems are large and sparse. As a result, we use linear, stationary iteration met…
 
 **Contributors:** [@hdieye](https://github.com/hdieye)
 

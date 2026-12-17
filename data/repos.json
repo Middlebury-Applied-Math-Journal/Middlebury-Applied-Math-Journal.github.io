@@ -2,7 +2,7 @@
   "org": "Middlebury-Applied-Math-Journal",
   "title": "Middlebury Applied Math Journal",
   "description": "A senior student research journal on mathematical methods and their applications.",
-  "builtAt": "2026-12-17T14:25:28.708Z",
+  "builtAt": "2026-12-17T15:10:32.786Z",
   "repos": [
     {
       "name": "alzheimers-biomarker-cascade",
@@ -104,7 +104,7 @@
       "displayTitle": "The Chebyshev Acceleration of the Jacobi Method for Solving Sparse Linear Systems",
       "htmlUrl": "https://github.com/Middlebury-Applied-Math-Journal/chebyshev-semi-iteration",
       "description": null,
-      "summary": "Course: MATH 0728 Advanced Numerical Analysis",
+      "summary": "Solving linear systems is a task shared among several fields such as math, science, and engineering. Using direct row reduction or Gaussian elimination to tackle these problems is common, but becomes computationally expensive when linear systems are large and sparse. As a result, we use linear, stationary iteration met…",
       "contributors": [
         {
           "login": "hdieye",
@@ -116,7 +116,7 @@
       "contributorsOverflow": false,
       "isFork": false,
       "isArchived": false,
-      "updatedAt": "2026-12-15T23:51:09Z",
+      "updatedAt": "2026-12-17T15:09:09Z",
       "topics": [
         "issue-2",
         "the-need-for-speed"
