@@ -2,7 +2,7 @@
   "org": "Middlebury-Applied-Math-Journal",
   "title": "Middlebury Applied Math Journal",
   "description": "A senior student research journal on mathematical methods and their applications.",
-  "builtAt": "2026-12-18T13:57:24.444Z",
+  "builtAt": "2026-12-19T13:17:55.222Z",
   "repos": [
     {
       "name": "alzheimers-biomarker-cascade",
@@ -65,15 +65,15 @@
       "contributorsOverflow": false,
       "isFork": false,
       "isArchived": false,
-      "updatedAt": "2026-12-15T05:57:04Z",
+      "updatedAt": "2026-12-18T19:34:18Z",
       "topics": [
         "an-ode-to-numerical-odes",
         "issue-2"
       ],
-      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation/main/article/Laakman_Senior_Project_Final.pdf",
+      "pdfUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation/main/article/Laakman_Senior_Projectpdf.pdf",
       "bio": {
         "markdownUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation/main/bio/bio.md",
-        "imageUrl": null,
+        "imageUrl": "https://raw.githubusercontent.com/Middlebury-Applied-Math-Journal/bratu-pseudo-arclength-continuation/main/bio/IMG_5741.jpg",
         "name": "Alex Laakmann"
       }
     },
