@@ -2,7 +2,7 @@
   "org": "Middlebury-Applied-Math-Journal",
   "title": "Middlebury Applied Math Journal",
   "description": "A senior student research journal on mathematical methods and their applications.",
-  "builtAt": "2026-12-19T13:17:55.222Z",
+  "builtAt": "2026-12-20T13:26:27.578Z",
   "repos": [
     {
       "name": "alzheimers-biomarker-cascade",
@@ -371,7 +371,7 @@
       "contributorsOverflow": false,
       "isFork": false,
       "isArchived": false,
-      "updatedAt": "2026-12-15T05:01:11Z",
+      "updatedAt": "2026-12-19T21:24:53Z",
       "topics": [
         "an-ode-to-numerical-odes",
         "issue-2"
